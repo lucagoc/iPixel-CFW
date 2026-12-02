@@ -1,3 +1,5 @@
+REPO HAS BEEN ARCHIVED. Go see https://github.com/Almo7aya/openipixelcolor
+
 # iPixel-CFW
 
 Trying to make a custom firmware for LED Matrix controlled by iPixel Color App (Early State)
